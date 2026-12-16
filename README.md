@@ -1,20 +1,66 @@
-1. Host:
-A host is a device connected to a network.
+Server Directory
 
-2. IP Address:
-An IP address identifies a device on a network.
+Project Overview
 
-3. Port:
-A port identifies a specific application or service.
+Server Directory is a Java console application developed for managing and searching server information.
 
-4. Protocol:
-A protocol is a set of rules for network communication.
+Server Class
 
-5. Socket:
-A socket is an endpoint for network communication.
+The Server class contains four attributes:
 
-6. Client:
-A client requests services from a server.
+- Name
+- Host
+- Port
+- Protocol
 
-7. Server:
-A server provides services to clients.
+The class uses Encapsulation by declaring all attributes as private.
+
+A constructor is used to initialize server objects and validate their information.
+
+Getter methods are used to access the private attributes.
+
+ArrayList
+
+An ArrayList is used to store five Server objects.
+
+The application displays all stored servers and allows searching for a server by its protocol.
+
+HashMap
+
+A HashMap is used to search for and retrieve a server by its name.
+
+Object-Oriented Programming Concepts
+
+The project uses the following concepts:
+
+- Class and Object
+- Encapsulation
+- Constructor
+- Getters
+- Data Validation
+
+Technologies Used
+
+- Java
+- Eclipse IDE
+- ArrayList
+- HashMap
+
+How to Run
+
+1. Open the project in Eclipse.
+2. Open ServerDirectory.java.
+3. Click the Run button.
+4. View the output in the Console.
+
+Output
+
+The program displays all five servers, searches by protocol, and retrieves a server by name.
+
+A screenshot of the program output is included in this repository.
+
+Files
+
+- Server.java
+- ServerDirectory.java
+- ServerDirectory_Output.png
